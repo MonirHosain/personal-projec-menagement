@@ -1,0 +1,17 @@
+{
+  "name": "personal-life-business-manager",
+  "version": "1.0.0",
+  "description": "Offline-first Windows desktop app for personal projects, businesses, and finance management.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron ."
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.8.1",
+    "chart.js": "^4.4.8",
+    "electron": "^37.2.0"
+  }
+}
