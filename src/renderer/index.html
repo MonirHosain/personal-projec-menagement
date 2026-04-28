@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Life & Business Manager</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app" class="app">
+    <aside class="left-panel">
+      <h1>Manager</h1>
+      <button class="nav-btn active" data-view="dashboard">Dashboard</button>
+      <button class="nav-btn" data-view="projects">Projects</button>
+      <button class="nav-btn" data-view="finance">Finance</button>
+      <button class="nav-btn" data-view="farm">Farm</button>
+      <button class="nav-btn" data-view="construction">Construction</button>
+      <button class="nav-btn" data-view="shop">Shop</button>
+      <button class="nav-btn" data-view="backup">Backup</button>
+      <div class="spacer"></div>
+      <button id="themeToggle" class="secondary-btn">Toggle Dark Mode</button>
+    </aside>
+
+    <main id="mainContent" class="middle-panel"></main>
+
+    <aside class="right-panel">
+      <h2>Insights</h2>
+      <div id="insights"></div>
+      <div class="search-area">
+        <input id="globalSearch" placeholder="Search transactions, projects..." />
+      </div>
+      <div id="searchResults" class="mini-list"></div>
+    </aside>
+  </div>
+
+  <script src="../../node_modules/chart.js/dist/chart.umd.js"></script>
+  <script src="./renderer.js"></script>
+</body>
+</html>

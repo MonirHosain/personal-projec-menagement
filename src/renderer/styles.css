@@ -1,0 +1,110 @@
+:root {
+  --bg: #f4f7fb;
+  --card: #ffffff;
+  --text: #19212b;
+  --muted: #6f7e8f;
+  --accent: #2f6feb;
+  --border: #d8e0ea;
+}
+
+body.dark {
+  --bg: #0f141a;
+  --card: #1b232d;
+  --text: #e6edf3;
+  --muted: #94a3b8;
+  --accent: #4f8cff;
+  --border: #2b3645;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+.app {
+  display: grid;
+  grid-template-columns: 220px 1fr 320px;
+  min-height: 100vh;
+}
+.left-panel, .middle-panel, .right-panel { padding: 16px; }
+.left-panel {
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.middle-panel { overflow: auto; }
+.right-panel {
+  border-left: 1px solid var(--border);
+}
+.nav-btn, .primary-btn, .secondary-btn {
+  border: 1px solid var(--border);
+  background: var(--card);
+  padding: 10px;
+  border-radius: 8px;
+  color: var(--text);
+  cursor: pointer;
+}
+.nav-btn.active, .primary-btn {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 12px;
+}
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-top: 4px;
+  margin-bottom: 8px;
+  background: var(--card);
+  color: var(--text);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  padding: 8px;
+  font-size: 13px;
+}
+.badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  background: #e8eefc;
+  color: #2558d9;
+}
+.mini-list {
+  max-height: 420px;
+  overflow: auto;
+}
+.list-item {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px;
+  margin-bottom: 6px;
+  background: var(--card);
+}
+.spacer { flex: 1; }
+.search-area { margin-top: 12px; }
+@media (max-width: 1200px) {
+  .app { grid-template-columns: 200px 1fr; }
+  .right-panel { display: none; }
+}
